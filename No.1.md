@@ -15,7 +15,7 @@ see training log at `./trainlog/no1.log`
 |dnn|tanh|97.65%|
 |dnn|sigmoid|98.08%|
 |dnn|softplus|98.20%|
-|cnn|relu|99.16%|
-|cnn|tanh|98.57%|
-|cnn|sigmoid|98.88%|
-|cnn|softplus|98.9%|
+|cnn|relu|99.26%|
+|cnn|tanh|99.14%|
+|cnn|sigmoid|99.00%|
+|cnn|softplus|99.13%|
