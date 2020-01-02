@@ -1,0 +1,9 @@
+# Requirements
+
+```
+pytorch >= 1.3.0
+torchvision >= 0.4.1
+tqdm
+```
+
+# 
