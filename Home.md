@@ -1,1 +1,1 @@
-Welcome to the XAI wiki!
+Welcome to the XAI Wiki!
